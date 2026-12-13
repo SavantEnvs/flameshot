@@ -1,0 +1,8 @@
+config
+-m
+#ff00ff
+-k
+blue
+-t
+false
+-f

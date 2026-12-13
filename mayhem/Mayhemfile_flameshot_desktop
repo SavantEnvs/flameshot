@@ -1,0 +1,11 @@
+project: savantenvs/flameshot
+target: flameshot_desktop
+
+cmds:
+  - cmd: /mayhem/flameshot_desktop
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/flameshot_desktop/testsuite

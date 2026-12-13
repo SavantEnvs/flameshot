@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Edit
+Name[de]=Bearbeiten
+Comment=Text editor
+Comment[de]=Editor
+Exec=gedit %U
+Icon=accessories-text-editor
+Terminal=true
+Categories=Utility;TextEditor;Development;

@@ -1,0 +1,6 @@
+screen
+-n
+0
+--region
+all
+-p
